@@ -1,0 +1,108 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  list-style: none;
+}
+.container {
+  max-width: 1400px;
+  width: 100%;
+  margin: 0 auto;
+}
+
+body {
+  background-color: white;
+}
+
+.menu {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+  column-gap: 50px;
+  margin-top: 20px;
+}
+
+.menu input {
+  padding: 8px 40px;
+  background-color: transparent;
+  border: 2px solid black;
+  border-radius: 20px;
+  color: #7a7a7a;
+}
+
+.menu input::placeholder {
+  color: #7a7a7a;
+}
+
+.menu button {
+  background-color: transparent;
+  border: 2px solid black;
+  padding: 8px 40px;
+  color: #7a7a7a;
+  border-radius: 20px;
+  cursor: pointer;
+  transition: 0.5s;
+}
+
+.menu button:hover {
+  background-color: #7a7a7a;
+  color: black;
+}
+
+select {
+  padding: 8px;
+  width: 160px;
+  background-color: transparent;
+  border: 2px solid black;
+  border-radius: 20px;
+  color: #7a7a7a;
+}
+select option {
+  color: black;
+}
+.main {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 20px;
+  flex-wrap: wrap;
+  margin-top: 100px;
+}
+.box {
+  width: 300px;
+  height: 300px;
+  color: #7a7a7a;
+  border: 3px solid black;
+  border-radius: 10px;
+}
+.box img {
+  width: 100%;
+  height: 160px;
+  border-radius: 10px;
+}
+
+#sun,
+#moon {
+  font-size: 25px;
+}
+#sun {
+  display: none;
+}
+
+.dark {
+  background-color: rgba(0, 0, 0, 0.82);
+  color: white;
+}
+
+@media (max-width: 768px) {
+  .menu {
+    gap: 40px;
+  }
+}
+
+@media (max-width: 475px) {
+  .menu {
+    gap: 20px;
+  }
+}
